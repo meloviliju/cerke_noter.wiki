@@ -1,0 +1,18 @@
+# Overview
+Mainly used in `.txt` or `.json` file.  
+All are written in Latin alphabet and some symbol.(= and /)  
+Notes are saved as array-type object.  
+
+## Element
+Composed of five elements: black player, red player, first player's color, season, and note.
+
+## Movement
+Transcribe movements according to League's Site. (For notation rule,  cf. [here](https://sites.google.com/view/cet2kaik/the-standardized-rule-in-english/notation-system?authuser=0))
+
+## Declaration
+The declaration (taxt and tymor) is added after the movement inserting '=' between them. (ex. "zaiVziza2=tymor")  
+
+## Hands
+The hands are added after the declaration inserting '=' between them.  
+Every hand's name is the initials of the component pieces' names. (ex. The culture -> GSO, The attack -> HAP)  
+Pieces are sorted in descending order according to each's number. (For piece's number, cf. [here](https://sites.google.com/view/cet2kaik/%E7%B4%99%E6%9C%BA%E6%88%A6?authuser=0))
