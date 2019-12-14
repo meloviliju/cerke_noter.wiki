@@ -15,5 +15,5 @@ Don't you know cerke? See [here](https://sites.google.com/view/cet2kaik/%E7%B5%B
 ### Output
 - Can move to another screen by tapping `ENTER` when lower textview is empty.  
 - Each of blanks corresponds to black player, red player, first player's color, and season.  
-- The file name is saved on `storage/emulated/0/Android/data/com.schwert398.cerkenoter.beta/files`  
+- The file is saved on `storage/emulated/0/Android/data/com.schwert398.cerkenoter.beta/files`  
 - File type is txt but can be treated as if json.
