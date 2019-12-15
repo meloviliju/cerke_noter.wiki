@@ -16,3 +16,30 @@ The declaration (taxt and tymor) is added after the movement inserting '=' betwe
 The hands are added after the declaration inserting '=' between them.  
 Every hand's name is the initials of the component pieces' names. (ex. The culture -> GSO, The attack -> HAP)  
 Pieces are sorted in descending order according to each's number. (For piece's number, cf. [here](https://sites.google.com/view/cet2kaik/%E7%B4%99%E6%9C%BA%E6%88%A6?authuser=0))
+
+## Sample
+```
+{
+    "black":"kuai1",
+    "red":"iei2",
+    "first":"red",
+    "season":"summer",
+    "note":[
+        "meAxeze3",
+        "mauAmaimy1",
+        "zoMnine",
+        "ziaKxiacau",
+        "caCcizo",
+        "zaiVzo",
+        "caiPcy",
+        "BVzi",
+        "maiAmima2",
+        "paOma",
+        "pauScaucai",
+        "zoVto",
+        "miaHxaito4=tymor",
+        "tiPto3",
+        "caiScixe1=taxt=HCV/SC/HT"
+    ]
+}
+```
