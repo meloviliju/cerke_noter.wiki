@@ -12,13 +12,13 @@ Transcribe movements according to League's Site. (For notation rule,  cf. [here]
 ## Declaration
 The declaration (taxt and tymor) is added after the movement inserting '=' between them. (ex. "zaiVziza2=tymor")  
 
-## Hands 
+## Hands
 The hands are added after the declaration inserting '=' between them.  
-Each hand's name is an acronym of each's component pieces' names. (ex. The Culture -> GSO, The Attack -> HAP)  
+Each hand's name is an acronym of each's component. (ex. The Culture -> GSO, The Attack -> HAP)  
 Pieces are sorted in descending order according to each's number. (For piece's number, cf. [here](https://sites.google.com/view/cet2kaik/%E7%B4%99%E6%9C%BA%E6%88%A6?authuser=0))  
 
 Special hands have a different naming style from that of normal hands.   
-If a hand satisfies "The Flash", add 'F' to hand as prefix. (ex. The Army (Flash) -> FGPP)  
+If a hand satisfies "The Flash", add 'F' to the hand as a prefix. (ex. The Army (Flash) -> FGPP)  
 Hands that worth negative points are expressed only by its point. (ex. The Stepping -> -5, The Futile Move -> -3)  
 
 ## Sample
