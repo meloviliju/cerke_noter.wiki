@@ -33,7 +33,7 @@ Hands that worth negative points are expressed only by its point. (ex. The Stepp
         "mauAmaimy1",
         "zoMnine",
         "ziaKxiacau",
-        "caCcizo",
+        "caCcizo4",
         "zaiVzo",
         "caiPcy",
         "BVzi",
