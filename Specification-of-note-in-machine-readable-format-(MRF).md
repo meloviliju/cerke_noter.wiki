@@ -16,6 +16,7 @@ The declaration (taxt and tymor) is added after the movement inserting '=' betwe
 The hands are added after the declaration inserting '=' between them.  
 Each hand's name is an acronym of each's component. (ex. The Culture -> GSO, The Attack -> HAP)  
 Pieces are sorted in descending order according to each's number. (For piece's number, cf. [here](https://sites.google.com/view/cet2kaik/%E7%B4%99%E6%9C%BA%E6%88%A6?authuser=0))  
+Every hand is separated from another with '/' between.  
 
 Special hands have a different naming style from that of normal hands.   
 If a hand satisfies "The Flash", add 'F' to the hand as a prefix. (ex. The Army (Flash) -> FGPP)  
