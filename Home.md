@@ -9,11 +9,11 @@ Don't you know cerke? See [here](https://sites.google.com/view/cet2kaik/%E7%B5%B
 - The previous hand is shown on upper textview.
 - Can transcribe notes by tapping grids, images, buttons, and spinner.  
 - Can abort one input by tapping `DELETE`.  
-- Can move to next hand by tapping `ENTER`.  
-- Can move to previous hand by tapping lower textview.  
+- Can move on next hand by tapping `ENTER`.  
+- Can edit previous hand by tapping lower textview.  
 
 ### Output
-- Can move to another screen by tapping `ENTER` when lower textview is empty.  
+- Move to another screen by tapping `ENTER` when lower textview is empty. (To go back, tap back button)  
 - Each of blanks corresponds to black player, red player, first player's color, season, and hands. (for notation rule of hands, see [here](https://github.com/schwert398/cerke_noter/wiki/Specification-of-note-in-machine-readable-format-(MRF)#hands))  
 - The file is saved on `storage/emulated/0/Android/data/com.schwert398.cerkenoter.beta/files`  
 - File type is txt but can be treated as if json.
