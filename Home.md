@@ -4,6 +4,7 @@ app is developed to help cerke players taking note of the game.
 Don't you know cerke? See [here](https://sites.google.com/view/cet2kaik/%E7%B5%B1%E4%B8%80%E8%A6%8F%E5%89%87?authuser=0). (for English speaker, [here](https://sites.google.com/view/cet2kaik/the-standardized-rule-in-english?authuser=0))
 
 ## Usage
+This wiki corresponds only to the 2nd newest version (for the latest, please read release note also).
 ### Transcribe
 - The current hand is shown on lower textview.
 - The previous hand is shown on upper textview.
