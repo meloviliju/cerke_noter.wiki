@@ -7,26 +7,26 @@ Notes are saved as array-type object.
 Composed of five elements: black player, red player, first player's color, season, and note.
 
 ## Movement
-Transcribe movements according to League's Site. (For notation rule,  cf. [here](https://sites.google.com/view/cet2kaik/the-standardized-rule-in-english/notation-system?authuser=0))
+Transcribe movements according to the Japan Cetkaik Association's website. (For notation rule,  cf. [here](https://sites.google.com/view/cet2kaik/the-standardized-rule-in-english/notation-system?authuser=0))
 
 ## Declaration
-The declaration (*taxt* and *tymor*) is added after the movement inserting '=' between them. (ex. "zaiVziza2=tymor")  
+The declaration (*taxt* and *tymor*) is added after the movement, with '=' between them. (ex. "zaiVziza2=tymor")  
 
 ## Hands
-The hands are added after the declaration inserting '=' between them.  
-Each hand's name is an acronym of each's component. (ex. The Culture -> GSO, The Attack -> HAP)  
-Pieces are sorted in descending order according to each's number. (For piece's number, cf. [here](https://sites.google.com/view/cet2kaik/%E7%B4%99%E6%9C%BA%E6%88%A6?authuser=0))  
-Every hand is separated from another with '/' between.  
+The hands are added after the declaration, with '=' between them.  
+Each hand's name is an acronym of the pieces comprising the hand. (ex. The Culture -> GSO, The Attack -> HAP)  
+Pieces are sorted in descending order according to the number corresponding to the piece. (cf. [here](https://sites.google.com/view/cet2kaik/%E7%B4%99%E6%9C%BA%E6%88%A6?authuser=0))  
+Every hand is separated from another with a '/' between.  
 
 Special hands have a different naming style from that of normal hands.   
 If a hand satisfies "The Flash", add 'F' to the hand as a prefix. (ex. The Army (Flash) -> FGPP)  
-Hands that worth negative points are expressed only by its point. (ex. The Stepping -> -5, The Futile Move -> -3)  
+Hands that are worth negative points are expressed only by its point. (ex. The Stepping -> -5, The Futile Move -> -3)  
 
 ## Comment
-Comment is usually allowed only when human error happens and it have serious effect to the game system.  
-(ex. Overrated or Overlooked hand, mistake the move of the score)  
+Comment is usually allowed only when human error happens and it has some serious effect to the game system.  
+(ex. Overrated or Overlooked hand, mistook the move of the score)  
 Comment is the independent element in the `note` array-object, and added to the last of `note` array-object as a string-object.  
-To show the element is a comment, put `_`(under score) to the start.  
+To show the element is a comment, put an `_`(underscore) in front.  
 After describing error, write the correct information.
 ```
     ~,
