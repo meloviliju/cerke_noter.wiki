@@ -1,10 +1,10 @@
 # Overview
 Mainly used in `.txt` or `.json` file.  
-All are written in Latin alphabet and some symbol.(= and /)  
-Notes are saved as array-type object.  
+All are written with Latin alphabets and some symbols.(= and /)  
+Notes are saved as an array-type object.  
 
 ## Element
-Composed of five elements: black player, red player, first player's color, season, and note.
+A file is composed of five elements: black player, red player, first player's color, season, and note.
 
 ## Movement
 Transcribe movements according to the Japan Cetkaik Association's website. (For notation rule,  cf. [here](https://sites.google.com/view/cet2kaik/the-standardized-rule-in-english/notation-system?authuser=0))
@@ -23,11 +23,11 @@ If a hand satisfies "The Flash", add 'F' to the hand as a prefix. (ex. The Army 
 Hands that are worth negative points are expressed only by its point. (ex. The Stepping -> -5, The Futile Move -> -3)  
 
 ## Comment
-Comment is usually allowed only when human error happens and it has some serious effect to the game system.  
+A comment is usually allowed only when a human error happens and it has some serious effect on the game system.  
 (ex. Overrated or Overlooked hand, mistook the move of the score)  
-Comment is the independent element in the `note` array-object, and added to the last of `note` array-object as a string-object.  
+A comment is an independent element in the `note` array-object, and added to the last of `note` array-object as a string-object.  
 To show the element is a comment, put an `_`(underscore) in front.  
-After describing error, write the correct information.
+After describing the error, write the correct information.
 ```
     ~,
     "_Overrated FHAP. (actually HAP)",
