@@ -16,5 +16,5 @@ This wiki corresponds only to the 2nd newest version (for the latest, please als
 ### Output
 - Move to another screen by tapping `ENTER` when lower textview is empty. (To go back, tap back button)  
 - Each of blanks corresponds to black player, red player, first player's color, season, and hands. (for notation rule of hands, see [here](https://github.com/schwert398/cerke_noter/wiki/Specification-of-note-in-machine-readable-format-(MRF)#hands))  
-- The file is saved on `storage/emulated/0/Android/data/com.schwert398.cerkenoter.beta/files`  
+- The file is saved on `storage/emulated/0/Android/data/com.meloviliju.cerkenoter.beta/files`  
 - File type is txt but can be treated as if json.
